@@ -1,1 +1,1 @@
-image here
+![Class Diagram](https://github.com/d-mooers/The-Market-Client/blob/development/docs/ClassDiagram.png)
